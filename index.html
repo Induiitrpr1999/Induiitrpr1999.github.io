@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-EE07S040WY"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+
+      gtag('config', 'G-EE07S040WY');
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--==================== ICONS ====================-->
+    <link
+      rel="stylesheet"
+      href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"
+    />
+
+    <!--==================== CSS ====================-->
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/loader.css" />
+
+    <title>Indumouli Nandy - Portfolio</title>
+  </head>
+
+  <body>
+    <div class="loader-body" id="loader">
+      <div class="loader"></div>
+    </div>
+    <script type="text/javascript">
+      document.body.onload = function () {
+        setTimeout(function () {
+          var preloader = document.getElementById('loader');
+          if (!preloader.classList.contains('done')) {
+            preloader.classList.add('done');
+          }
+        }, 1000);
+      };
+    </script>
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#" class="nav__logo">Indumouli Nandy</a>
+
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list grid">
+            <li class="nav__item">
+              <a href="#home" class="nav__link active-link">
+                <i class="uil uil-estate nav__icon"></i> Home
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#about" class="nav__link">
+                <i class="uil uil-user nav__icon"></i> About
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#skills" class="nav__link">
+                <i class="uil uil-file-alt nav__icon"></i> Skills
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#qualification" class="nav__link">
+                <i class="uil uil-award-alt nav__icon"></i> Qualifications
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#projects" class="nav__link">
+                <i class="uil uil-award-alt nav__icon"></i> Projects
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#contact" class="nav__link">
+                <i class="uil uil-message nav__icon"></i> Contact
+              </a>
+            </li>
+          </ul>
+          <i class="uil uil-times nav__close" id="nav-close"></i>
+        </div>
+        <div class="nav__btns">
+          <!-- Theme Change Button -->
+          <i class="uil uil-moon change-theme" id="theme-button"></i>
+
+          <div class="nav__toggle" id="nav-toggle">
+            <i class="uil uil-apps"></i>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+      <!--==================== HOME ====================-->
+      <section class="home section" id="home">
+        <div class="home__container container grid">
+          <div class="home__content grid">
+            <div class="home__social">
+              <a
+                href="https://www.linkedin.com/in/indumouli-nandy-202b631b0/"
+                target="_blank"
+                class="home__social-icon"
+              >
+                <i class="uil uil-linkedin"></i>
+              </a>
+
+              <a
+                href="https://github.com/Induiitrpr1999"
+                target="_blank"
+                class="home__social-icon"
+              >
+                <i class="uil uil-github"></i>
+              </a>
+</div>
+
+            <div class="home__image">
+              <svg
+                class="home__blob"
+                viewBox="0 0 200 187"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <mask id="mask0" mask-type="alpha">
+                  <path
+                    d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 165.547 
+                                    130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 129.362C2.45775 
+                                    97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 -0.149132 97.9666 
+                                    0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"
+                  />
+                </mask>
+                <g mask="url(#mask0)">
+                  <path
+                    d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 
+                                    165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 
+                                    129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 
+                                    -0.149132 97.9666 0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"
+                  />
+
+                  <image
+                    class="home__blob-img"
+                    x="10"
+                    y="5"
+                    xlink:href="/images/home.png"
+                  />
+                </g>
+              </svg>
+            </div>
+
+            <div class="home__data">
+              <h1 class="home__title">Hi, I'm Indumouli</h1>
+              <h3 class="home__subtitle">Research Scholar @ IIT Kharagpur</h3>
+              <!-- <p class="home__description">
+                            Pursuing Ph.D. in Computer Science & Engineering from IIT Kharagpur.
+                        </p> -->
+              <a href="#contact" class="button button--flex">
+                Contact Me <i class="uil uil-message button__icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== ABOUT ====================-->
+      <section class="about section" id="about">
+        <h2 class="section__title">About Me</h2>
+        <span class="section__subtitle">My Introduction</span>
+
+        <div class="about__container container grid">
+          <!-- <img src="/images/about.jpg" alt="" class="about__img"> -->
+          <div class="about__img">
+            <svg
+              class="about__blob"
+              viewBox="0 0 550 592"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <mask id="maskBorder" mask-type="alpha">
+                <path
+                  d="M263 48.1782C270.426 43.891 279.574 43.891 287 48.1782L501.157 
+                               171.822C508.583 176.109 513.157 184.032 513.157 192.606V439.894C513.157 
+                               448.468 508.583 456.391 501.157 460.678L287 584.322C279.574 588.609 
+                               270.426 588.609 263 584.322L48.843 460.678C41.4174 456.391 36.843 448.468 36.843 
+                               439.894V192.606C36.843 184.032 41.4174 176.109 48.843 171.822L263 48.1782Z"
+                  fill="black"
+                />
+              </mask>
+              <g mask="url(#maskBorder)">
+                <rect x="37" width="476" height="630" fill="url(#pattern2)" />
+
+                <path
+                  d="M285 51.6423L499.157 175.286C505.345 178.859 509.157 185.461 509.157 
+                               192.606V439.894C509.157 447.039 505.345 453.641 499.157 457.214L285 
+                               580.858C278.812 584.43 271.188 584.43 265 580.858L50.843 457.214C44.655 453.641 
+                               40.843 447.039 40.843 439.894V192.606C40.843 185.461 44.655 178.859 50.843 
+                               175.286L265 51.6423C271.188 48.0697 278.812 48.0696 285 51.6423Z"
+                  stroke="black"
+                  stroke-width="10"
+                />
+              </g>
+
+              <!-- <rect x="37" width="476" height="300" fill="url(#pattern3)"/> -->
+
+              <defs>
+                <pattern
+                  id="pattern2"
+                  patternContentUnits="objectBoundingBox"
+                  width="1"
+                  height="1"
+                >
+                  <use
+                    href="#imageBorder"
+                    transform="matrix(0.00143057 0 0 0.00108108 0.0404062 0)"
+                  />
+                </pattern>
+
+                <pattern
+                  id="pattern3"
+                  patternContentUnits="objectBoundingBox"
+                  width="1"
+                  height="1"
+                >
+                  <use
+                    href="#imageBorder"
+                    transform="matrix(0.00143057 0 0 0.00226984 0.0404062 0)"
+                  />
+                </pattern>
+
+                <!-- Insert your profile (recommended size: 640 x 940) -->
+                <image
+                  class="about__blob-img"
+                  id="imageBorder"
+                  width="640"
+                  height="940"
+                  href="/images/about.jpg"
+                />
+              </defs>
+            </svg>
+          </div>
+
+          <div class="about__data">
+            <p class="about__description">
+              I'm Indumouli Nandy, a passionate data enthusiast with a strong
+              foundation in Electrical and Electronics Engineering, holding a
+              B.Tech degree. I completed a dual Master's programme in Data
+              Science and Management, jointly offered by IIT Ropar and IIM
+              Amritsar. My journey is driven by the pursuit of leveraging
+              data-driven insights to solve complex challenges and drive
+              business growth. Currently, I am a Research Scholar in the
+              Department of Computer Science and Engineering at IIT Kharagpur.
+              Let's connect and explore opportunities where my expertise can
+              make a meaningful impact.
+            </p>
+            <div class="about__achievements">
+              <h3 class="about__title">Achievements</h3>
+              <p class="about__description">
+                ISI PGDSMA Examination — Final Merit List Rank: 18<br />
+                GRE Score: 327
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== SKILLS ====================-->
+      <section class="skills section" id="skills">
+        <h2 class="section__title">Skills</h2>
+        <span class="section__subtitle">My Technical Knowledge</span>
+        <div class="skills__container container grid">
+          <!--==================== SKILL 1 ====================-->
+          <div class="skills__content">
+            <i class="uil uil-book-open skills__icon"></i>
+            <h3 class="skills__title">Coursework</h3>
+            <p class="skills__description">
+              Artificial Intelligence, Machine Learning, Neural Networks, Text
+              Mining
+            </p>
+
+            <span
+              class="button button--flex button--small button--link education__button"
+              id="skills__button"
+            >
+              View More <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+
+            <div class="education__modal" id="skills__modal">
+              <div class="skills__modal-content">
+                <h4 class="skills__modal-title">Coursework</h4>
+                <i class="uil uil-times education__modal-close"></i>
+                <div class="two-columns">
+                  <ul class="skills__modal-skillss grid column">
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Artificial Intelligence
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Neural Networks
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Soft Computing
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Data Structures
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Probability & Statistics
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Calculus
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Numerical Methods
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Operating Systems
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Network Programming
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Internet of Things
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Theory of Computation
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Computer Architecture
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Linux Programming
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Information Security
+                      </p>
+                    </li>
+                  </ul>
+
+                  <ul class="skills__modal-skillss grid column">
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Machine Learning
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Text Mining
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        DBMS
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Analysis of Algorithms
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Discrete Mathematics
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Algebra
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        LPP
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Computer Networks
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Software Engineering
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Mobile AdHoc Networks
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Compiler Design
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Computer Graphics
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Image Processing
+                      </p>
+                    </li>
+                    <li class="skills__modal-skills">
+                      <p>
+                        <i
+                          class="uil uil-check-circle education__modal-icon"
+                        ></i>
+                        Internet Technologies
+                      </p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--==================== SKILL 2 ====================-->
+          <div class="skills__content">
+            <i class="uil uil-arrow skills__icon"></i>
+            <h3 class="skills__title">General</h3>
+            <p class="skills__description">
+              Python, C/C++, Java, Git/GitHub, SQL, MATLAB
+            </p>
+          </div>
+
+          <!--==================== SKILL 3 ====================-->
+          <div class="skills__content">
+            <i class="uil uil-brain skills__icon"></i>
+            <h3 class="skills__title">
+              Data Science & <br />
+              Machine Learning
+            </h3>
+            <p class="skills__description">
+              pandas, numpy, scikit-learn, NLTK, OpenCV, matplotlib, seaborn
+            </p>
+          </div>
+
+          <!--==================== SKILL 4 ====================-->
+          <div class="skills__content">
+            <i class="uil uil-globe skills__icon"></i>
+            <h3 class="skills__title">Web Technologies</h3>
+            <p class="skills__description">HTML5, CSS, JavaScript, PHP</p>
+          </div>
+
+          <!--==================== SKILL 5 ====================-->
+          <div class="skills__content">
+            <i class="uil uil-laptop skills__icon"></i>
+            <h3 class="skills__title">IDEs</h3>
+            <p class="skills__description">
+              VS Code, PyCharm, IntelliJ IDEA, Eclipse, Jupyter, Google Colab,
+              Anaconda
+            </p>
+          </div>
+
+          <!--==================== SKILL 6 ====================-->
+          <div class="skills__content">
+            <i class="uil uil-desktop-alt skills__icon"></i>
+            <h3 class="skills__title">Platform</h3>
+            <p class="skills__description">Linux, Windows</p>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== QUALIFICATION ====================-->
+      <section class="qualification section" id="qualification">
+        <h2 class="section__title">Qualifications</h2>
+        <span class="section__subtitle">My Personal Journey</span>
+
+        <div class="qualification__container container">
+          <div class="qualification__tabs">
+            <div
+              class="qualification__button button--flex qualification__active"
+              data-target="#education"
+            >
+              <i class="uil uil-graduation-cap qualification__icon"></i>
+              Education
+            </div>
+
+            <div
+              class="qualification__button button--flex"
+              data-target="#certification"
+            >
+              <i class="uil uil-notebooks qualification_icon"></i>
+              Certifications
+            </div>
+          </div>
+
+          <div class="qualification__sections">
+            <div class="qualification__content qualification__active" data-content id="education">
+              <div class="qualification__education">
+                <div>
+                  <h3 class="qualification__title">Ph.D. in Computer Science & Engineering</h3>
+                  <span class="qualification__subtitle">Indian Institute of Technology (IIT) Kharagpur<br />Kharagpur, West Bengal</span>
+                  <div class="qualification__calender"><i class="uil uil-calendar-alt"></i> 2025 - 2029</div>
+                  <p class="qualification__subtitle">CGPA: 7.5/10</p>
+                </div>
+                <div><span class="qualification__rounder"></span><span class="qualification__line"></span></div>
+              </div>
+              <div class="qualification__education">
+                <div></div><div><span class="qualification__rounder"></span><span class="qualification__line"></span></div>
+                <div>
+                  <h3 class="qualification__title">M.Sc. in Data Science & Management</h3>
+                  <span class="qualification__subtitle">Jointly offered by IIT Ropar & IIM Amritsar</span>
+                  <div class="qualification__calender"><i class="uil uil-calendar-alt"></i> 2023 - 2025</div>
+                  <p class="qualification__subtitle">CGPA: 2.864/4.33 (approximately 75%)</p>
+                </div>
+              </div>
+              <div class="qualification__education">
+                <div>
+                  <h3 class="qualification__title">B.Tech. in Electrical & Electronics Engineering</h3>
+                  <span class="qualification__subtitle">Institute of Engineering & Management (IEM), Kolkata<br />Maulana Abul Kalam Azad University of Technology (MAKAUT)</span>
+                  <div class="qualification__calender"><i class="uil uil-calendar-alt"></i> 2018 - 2022</div>
+                  <p class="qualification__subtitle">CGPA: 8.56/10</p>
+                </div>
+                <div><span class="qualification__rounder"></span><span class="qualification__line"></span></div>
+              </div>
+              <div class="qualification__education">
+                <div></div><div><span class="qualification__rounder"></span><span class="qualification__line"></span></div>
+                <div>
+                  <h3 class="qualification__title">Class XII</h3>
+                  <span class="qualification__subtitle">West Bengal Council of Higher Secondary Education</span>
+                  <div class="qualification__calender"><i class="uil uil-calendar-alt"></i> 2018</div>
+                  <p class="qualification__subtitle">Percentage: 84%</p>
+                </div>
+              </div>
+              <div class="qualification__education">
+                <div>
+                  <h3 class="qualification__title">Class X</h3>
+                  <span class="qualification__subtitle">West Bengal Board of Secondary Education</span>
+                  <div class="qualification__calender"><i class="uil uil-calendar-alt"></i> 2016</div>
+                  <p class="qualification__subtitle">Percentage: 92%</p>
+                </div>
+                <div><span class="qualification__rounder"></span></div>
+              </div>
+            </div>
+            <div class="qualification__content" data-content id="certification">
+              <div class="qualification__education"><div>
+                <h3 class="qualification__title">NPTEL Certification in Enhancing Soft Skills</h3>
+                <span class="qualification__subtitle">Issued by NPTEL</span>
+                <div class="qualification__calender"><i class="uil uil-calendar-alt"></i> April 2019</div>
+              </div><div><span class="qualification__rounder"></span><span class="qualification__line"></span></div></div>
+              <div class="qualification__education"><div></div><div><span class="qualification__rounder"></span><span class="qualification__line"></span></div><div>
+                <h3 class="qualification__title">Programming Fundamentals</h3>
+                <span class="qualification__subtitle">Issued by Duke University · Coursera</span>
+                <div class="qualification__calender"><i class="uil uil-calendar-alt"></i> October 2020</div>
+              </div></div>
+              <div class="qualification__education"><div>
+                <h3 class="qualification__title">IEEE Certification in 3G Wireless System</h3>
+                <span class="qualification__subtitle">Issued by IEEE</span>
+                <div class="qualification__calender"><i class="uil uil-calendar-alt"></i> May 2020</div>
+              </div><div><span class="qualification__rounder"></span><span class="qualification__line"></span></div></div>
+              <div class="qualification__education"><div></div><div><span class="qualification__rounder"></span></div><div>
+                <h3 class="qualification__title">NSDC Certification in C Language</h3>
+                <span class="qualification__subtitle">Issued by NSDC</span>
+                <div class="qualification__calender"><i class="uil uil-calendar-alt"></i> July 2020</div>
+              </div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== PROJECTS ====================-->
+      <section class="projects section" id="projects">
+        <h2 class="section__title">Projects</h2>
+        <span class="section__subtitle">Academic & Research Projects</span>
+        <div class="projects__container container grid">
+          <article class="projects__card">
+            <div class="projects__content">
+              <h2 class="projects__title">IoT-Based Low-Cost Heart Rate Monitoring System</h2>
+              <h3 class="projects__subtitle">B.Tech Final-Year Project · IEM Kolkata</h3>
+              <p class="projects__description">April 2022 – June 2022<br />Developed an IoT-based device to monitor a patient's heart rate.</p>
+            </div>
+          </article>
+          <article class="projects__card">
+            <div class="projects__content">
+              <h2 class="projects__title">Application of Matrix Inversion Theory in Cryptography</h2>
+              <h3 class="projects__subtitle">IIT Ropar</h3>
+              <p class="projects__description">August 2023<br />Utilized matrix inversion theory to perform encryption and decryption of text messages, applying the method to a practical cybersecurity example.</p>
+            </div>
+          </article>
+          <article class="projects__card">
+            <div class="projects__content">
+              <h2 class="projects__title">Creating Directed Acyclic Graph Using Clinical Dementia Rating</h2>
+              <h3 class="projects__subtitle">Project Intern · Centre for Brain Research, IISc Bangalore</h3>
+              <p class="projects__description">May 2024 – June 2024<br />Worked on the project “Creating Directed Acyclic Graph Using Clinical Dementia Rating” under the supervision of Prof. Neelam Sinha, Associate Professor at the Centre for Brain Research, IISc Bangalore.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!--==================== CONTACT ME ====================-->
+      <section class="contact section" id="contact">
+        <h2 class="section__title">Contact Me</h2>
+        <span class="section__subtitle">Get in Touch</span>
+
+        <div class="contact__container container grid">
+          <div class="contact__content">
+            <h3 class="contact__title">Contact Details</h3>
+
+            <div class="contact__info">
+              <div class="contact__card">
+                <i class="uil uil-fast-mail contact__card-icon"></i>
+                <h3 class="contact__card-title">Email</h3>
+                <span class="contact__card-data">2023dss1016@iitrpr.ac.in</span>
+                <a
+                  href="mailto:2023dss1016@iitrpr.ac.in"
+                  target="_blank"
+                  class="contact__button"
+                >
+                  Write Me
+                  <i class="uil uil-arrow-right contact__button-icon"></i>
+                </a>
+              </div>
+
+              <div class="contact__card">
+                <i class="uil uil-location-point contact__card-icon"></i>
+                <h3 class="contact__card-title">Location</h3>
+                <span class="contact__card-data"
+                  >Kharagpur, West Bengal, India</span
+                >
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Kharagpur%2C%20West%20Bengal%2C%20India"
+                  target="_blank"
+                  class="contact__button"
+                >
+                  View on Map
+                  <i class="uil uil-arrow-right contact__button-icon"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__content">
+            <h3 class="contact__title">Write me your message</h3>
+
+            <form action="" class="contact__form" id="contact__form">
+              <div class="contact__form-div">
+                <label for="" class="contact__form-tag">Name</label>
+                <input
+                  type="text"
+                  name="user_name"
+                  required
+                  placeholder="Enter your name"
+                  class="contact__form-input"
+                />
+              </div>
+
+              <div class="contact__form-div">
+                <label for="" class="contact__form-tag">Mail</label>
+                <input
+                  type="email"
+                  name="user_email"
+                  required
+                  placeholder="Enter your email"
+                  class="contact__form-input"
+                />
+              </div>
+
+              <div class="contact__form-div contact__form-area">
+                <label for="" class="contact__form-tag">Message</label>
+                <textarea
+                  name="user_message"
+                  id=""
+                  cols="30"
+                  rows="10"
+                  required
+                  placeholder="Enter your message"
+                  class="contact__form-input"
+                ></textarea>
+              </div>
+
+              <div style="display: none">
+                <input type="text" name="website" autocomplete="off" />
+              </div>
+
+              <!-- <div class="g-recaptcha" data-sitekey="6LeKgWMtAAAAAEYrm1sUlGu1-6rbQzdaHDIE9eWI"></div> -->
+
+              <button
+                class="contact__form-button button button--flex"
+                type="submit"
+              >
+                Send Message <i class="uil uil-message button__icon"></i>
+              </button>
+              <p class="contact__message" id="contact__message"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+      <div class="footer__bg">
+        <div class="footer__container container grid">
+          <div>
+            <h1 class="footer__title">Indumouli Nandy</h1>
+            <span class="footer__subtitle">Research Scholar @ IIT Kharagpur</span>
+          </div>
+          <div class="footer__socials">
+            <a
+              href="https://www.linkedin.com/in/indumouli-nandy-202b631b0/"
+              target="_blank"
+              class="footer__social"
+            >
+              <i class="uil uil-linkedin"></i>
+            </a>
+            <!-- <a href="https://www.facebook.com/Indumouli Nandy/" target="_blank" class="footer__social">
+                        <i class="uil uil-facebook"></i>
+                    </a> -->
+            <a href="https://github.com/Induiitrpr1999" target="_blank" class="footer__social"><i class="uil uil-github"></i></a>
+          </div>
+        </div>
+        <p class="footer__copy">
+          &#169;
+          <a href="https://github.com/Induiitrpr1999">github.com/Induiitrpr1999</a>.
+          All rights reserved
+        </p>
+      </div>
+    </footer>
+
+    <!--==================== SCROLL TOP ====================-->
+    <a href="#" class="scrollup" id="scroll-up">
+      <i class="uil uil-arrow-up scrollup__icon"></i>
+    </a>
+
+    <!--==================== MAIN JS ====================-->
+    <script src="/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+  </body>
+</html>
